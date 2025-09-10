@@ -1,0 +1,40 @@
+@media (max-width: 600px) {
+  .contenedor{
+    width: 98%;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+.contenedor__formulario {
+  width: 90%;
+  height: 270px;
+}
+
+.contenedor__label {
+  width: 200px;
+  font-size: 1.2em;
+}
+
+.contenedor__boton {
+  font-size: 1em;
+}
+
+.contenedor__datos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 98px;
+  height: 50px;
+}
+
+table td {
+  text-align: center;
+  font-size: 1em;
+  padding: 8px 0;
+}
