@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contactos</title>
+  <link rel="stylesheet" href="./css/fonts.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/movile.css">
+  <link rel="shortcut icon" href="./imagenes/Code.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/sweetalert2.css">
+  <script src="./js/sweetalert2.min.js"></script>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <div class="contenedor__formulario">
+
+      <h2 class="formulario__titulo">Ingreso de datos</h2>
+
+      <label class="formulario__label">
+        <input type="text" class="formulario__input" id="inputNombre" placeholder=" " autocomplete="off">
+        <span class="formulario__span">Nombre</span>
+      </label>
+
+      <label class="formulario__label">
+        <input type="text" class="formulario__input" id="inputApellido" placeholder=" " autocomplete="off">
+        <span class="formulario__span">Apellido</span>
+      </label>
+
+      <label class="formulario__label">
+        <input type="text" class="formulario__input" id="inputTelefono" placeholder=" " autocomplete="off">
+        <span class="formulario__span">Teléfono</span>
+      </label>
+
+      <div class="formulario__botones">
+        <button class="formulario__boton" id="botonRegistrar">Registrar</button>
+        <button class="formulario__boton" id="botonMostrar">Mostrar</button>
+      </div>
+
+    </div>
+
+    <div class="contenedor__datos">
+
+      <div class="contenedor__filtro">
+        <input type="text" id="formulario__input" placeholder="Nombre del Contacto" autocomplete="off">
+        <span class="icon-search" id="botonFiltrar"></span>
+      </div>
+
+      <table class="contenedor__tabla" id="tablaDatos">
+        <caption class="tabla_titulo">Registros</caption>
+        <thead>
+          <tr>
+            <th class="tabla_campos">ID</th>
+            <th class="tabla_campos">Nombre</th>
+            <th class="tabla_campos">Apellido</th>
+            <th class="tabla_campos">Teléfono</th>
+          </tr>
+        </thead>
+        <tbody class="tabla__recursos" id="resultados"></tbody>
+      </table>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js/script.js"></script>
+
+</body>
+
+</html>

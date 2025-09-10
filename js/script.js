@@ -1,11 +1,16 @@
 import * as libreria from "./libreria.js";
 
+
 libreria.configurarLocalStorage();
 
-botoRegistrar.addEventListener("click", libreria.registrarContacto);
 
-logicaBotonMostrar.addEventListener("click", libreria.logicaBotonMostrar);
+const botonRegistrar = document.getElementById("botonRegistrar");
+const botonMostrar = document.getElementById("botonMostrar");
+const inputFiltro = document.getElementById("formulario__input");
+const tablaDatos = document.getElementById("tablaDatos");
 
-inputFiltro.addEventListener("click", libreria.filtrarContactos);
 
+botonRegistrar.addEventListener("click", libreria.registrarContacto);
+botonMostrar.addEventListener("click", libreria.logicaBotonMostrar);
+inputFiltro.addEventListener("input", libreria.filtrarContactos);
 tablaDatos.addEventListener("click", libreria.delegarEventosTabla);
