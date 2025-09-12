@@ -9,15 +9,16 @@
   src: url("../fonts/Roboto-Regular.ttf");
 }
 
-html, body {
+html {
+  font-size: 100%;
   width: 100%;
   height: 100%;
-  font-size: 100%;
 }
 
 body {
   background: azure;
-  font-family: miFuente, sans-serif;
+  font-family: miFuente;
+  font-size: 100%;
 }
 
 .contenedor {
@@ -31,9 +32,10 @@ body {
 .contenedor__formulario {
   border: 1px solid gray;
   box-shadow: 0 0 3px rgba(0, 0, 0, 0.9);
-  width: 30%;
+  width: 80%;
   margin: 0 auto;
   display: flex;
+  width: 30%;
   flex-direction: column;
   align-items: center;
 }
@@ -63,6 +65,7 @@ body {
 }
 
 .formulario__input {
+  height: 100%;
   border: none;
   outline: none;
   border-bottom: 2px solid slateblue;
@@ -79,7 +82,8 @@ input[type="number"]::-webkit-outer-spin-button {
 }
 
 .formulario__input:focus + .formulario__span,
-.formulario__input:not(:placeholder-shown) + .formulario__span {
+.formulario__input:not(:placeholder-shown) + .formulario__span,
+.formulario__input:not(:placeholder-shown) + .formulario__span:focus-within {
   color: slateblue;
   transform: translate(0, -100%) scale(1);
 }
@@ -118,7 +122,7 @@ input[type="number"]::-webkit-outer-spin-button {
   gap: 2px;
 }
 
-#formulario__input { 
+.filtro__input { 
   font-size: 1em;
   padding: 5px;
 }
@@ -136,10 +140,12 @@ input[type="number"]::-webkit-outer-spin-button {
   margin: 0 auto;
   max-width: 800px;
   width: 100%;
+  height: auto;
 }
 
 .tabla_titulo {
   font-weight: bold;
+  margin-bottom: 5px;
   font-size: 20px;
   padding: 5px 0;
   text-align: center;
